@@ -1,0 +1,143 @@
+{
+ "model": "faster-whisper-small",
+ "rewizja": "536b0662742c02347bc0e980a01041f333bce120",
+ "model_bin_sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+ "model_bin_rozmiar": 483546902,
+ "czesci": [
+  {
+   "plik": "model.bin.part00",
+   "rozmiar": 19000000,
+   "sha256": "c991225b99450c0bc28f147d19ea1be116e26c719d2844d1210e049a4d611dee"
+  },
+  {
+   "plik": "model.bin.part01",
+   "rozmiar": 19000000,
+   "sha256": "2103b10f370635c46cc6c8777ee820fab856e1adfa25b6484fb25a088a290cc6"
+  },
+  {
+   "plik": "model.bin.part02",
+   "rozmiar": 19000000,
+   "sha256": "18676405b7cc0b95598aedc947aea3f60ed663dba3aff144970b28b3630e155e"
+  },
+  {
+   "plik": "model.bin.part03",
+   "rozmiar": 19000000,
+   "sha256": "e071452c6e5be1a56eb476957fb4de966fd3239951299dc5ef484508538fc6f8"
+  },
+  {
+   "plik": "model.bin.part04",
+   "rozmiar": 19000000,
+   "sha256": "8a34a7ef97800a8892982d41fd3e6f281cd621108c1d99ff0f8fba3f6bc43140"
+  },
+  {
+   "plik": "model.bin.part05",
+   "rozmiar": 19000000,
+   "sha256": "6c9a9709d293e02e7c7082e71986eb1860c9a39a61f8ee8c69e688705307ee40"
+  },
+  {
+   "plik": "model.bin.part06",
+   "rozmiar": 19000000,
+   "sha256": "edfd8a0f9d1517885cd23216e1226ae9b5d3fd8c56354f3c8ff1bb21a8834c97"
+  },
+  {
+   "plik": "model.bin.part07",
+   "rozmiar": 19000000,
+   "sha256": "11ae3652e5ade5b942fa0440820781c15e6ea22cae0e73563740b66a18427ba6"
+  },
+  {
+   "plik": "model.bin.part08",
+   "rozmiar": 19000000,
+   "sha256": "45e39e6759e5950258eba39c3c827f73eeb9b73a2c74203dc5882fb76bb20cc6"
+  },
+  {
+   "plik": "model.bin.part09",
+   "rozmiar": 19000000,
+   "sha256": "e21f7f87361cff29b121b88fe930f71794d263da83860f06f4ad8d0e22c21ec2"
+  },
+  {
+   "plik": "model.bin.part10",
+   "rozmiar": 19000000,
+   "sha256": "b8708bb2f6cb6db7880f70be3db25645eba2f92c66eb7cb76458299218fc7b42"
+  },
+  {
+   "plik": "model.bin.part11",
+   "rozmiar": 19000000,
+   "sha256": "747bb83212e743872d8ff3cce1767a51fc9ab2e43788e0416694f620e03a9304"
+  },
+  {
+   "plik": "model.bin.part12",
+   "rozmiar": 19000000,
+   "sha256": "cf30f2887557fa35db4bc63b6ff97d5fe2ac9ff6d1871432cca4cece7ab9978c"
+  },
+  {
+   "plik": "model.bin.part13",
+   "rozmiar": 19000000,
+   "sha256": "83ed1712748e6956c44daba30054aefd7758f62f11d6804df03d51387badd0db"
+  },
+  {
+   "plik": "model.bin.part14",
+   "rozmiar": 19000000,
+   "sha256": "3d93f989fb433973ecb0bb17eba3f0d55b1198a50fc2bf3a94e5241cbdc8a233"
+  },
+  {
+   "plik": "model.bin.part15",
+   "rozmiar": 19000000,
+   "sha256": "43202fd378fc4b8e4f26119867d3e7d4072f6d1ce8f4c9e9c8406af699d08d79"
+  },
+  {
+   "plik": "model.bin.part16",
+   "rozmiar": 19000000,
+   "sha256": "a719d76080f5e3e83fae4f02cac7d160a94e1f72631348fde8366a62f5bf17c4"
+  },
+  {
+   "plik": "model.bin.part17",
+   "rozmiar": 19000000,
+   "sha256": "3390f23db4b459e26ee6ba4a8ac7dd0db5b3514809fd52ea611904d3220908d4"
+  },
+  {
+   "plik": "model.bin.part18",
+   "rozmiar": 19000000,
+   "sha256": "b63f20916ba0d6dfc675c8aa195150c37ad8741701b746db7d24be1b9a7394cc"
+  },
+  {
+   "plik": "model.bin.part19",
+   "rozmiar": 19000000,
+   "sha256": "76672259c0b1ed4b5a4cddfe9f9a2ef8bb0d1de173de03798f570dc3e45944f2"
+  },
+  {
+   "plik": "model.bin.part20",
+   "rozmiar": 19000000,
+   "sha256": "8ee3627707ddd46c9b3c74ac0c5e2290a3388dcddd29e2e40c90b7714abe5a5b"
+  },
+  {
+   "plik": "model.bin.part21",
+   "rozmiar": 19000000,
+   "sha256": "87893db960bc3bff0e9b570050faefa99a9b2ab7e7d9c37731d9a6d95b08f963"
+  },
+  {
+   "plik": "model.bin.part22",
+   "rozmiar": 19000000,
+   "sha256": "4579098a03dcd7764fc6b661b8f9cc2449702bf519c1ae580af2c6cb24dc72e3"
+  },
+  {
+   "plik": "model.bin.part23",
+   "rozmiar": 19000000,
+   "sha256": "3e85faec73b5167d8cd298ea54cda2529879aa493f2c835cddb05f78d45fad00"
+  },
+  {
+   "plik": "model.bin.part24",
+   "rozmiar": 19000000,
+   "sha256": "20fe085bf1ebdceb0480b69e5af4bc254c8d6141f09025e3d3060e01db293b3a"
+  },
+  {
+   "plik": "model.bin.part25",
+   "rozmiar": 8546902,
+   "sha256": "1058efbbfced2955d0ac17ed0b7188dd4e8c2140261a4cb3a41fd36f29c47da9"
+  }
+ ],
+ "pozostale": {
+  "config.json": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+  "tokenizer.json": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+  "vocabulary.txt": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913"
+ }
+}
